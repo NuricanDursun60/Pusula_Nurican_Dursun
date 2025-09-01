@@ -54,7 +54,7 @@ Kurulum;
 1.  Bu repoyu klonlayın:
     ```bash
     git clone https://github.com/NuricanDursun60/Pusula_Nurican_Dursun.git
-    cd Pusula_Isim_Soyisim
+    cd Pusula_Nurican_Dursun
     ```
 2.  Gerekli kütüphaneleri yükleyin:
     ```bash
